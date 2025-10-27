@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>F1 - Clasificación de Pilotos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Clasificación de Pilotos - F1</h1>
+    <div class="controls">
+      <label for="season-select">Temporada:</label>
+      <select id="season-select">
+        <option value="2025">2025</option>
+        <option value="2024">2024</option>
+        <option value="2023">2023</option>
+      </select>
+
+      <input type="text" id="search" placeholder="Buscar piloto o escudería..." />
+
+      <button id="theme-toggle">🌙 Modo Oscuro</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="drivers-container" class="drivers-grid"></div>
+  </main>
+
+  <footer>
+    <p>Datos obtenidos de <a href="https://www.formula1.com/" target="_blank">Fórmula 1</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
